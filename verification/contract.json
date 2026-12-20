@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 球体-球体碰撞重叠与穿透深度查询器，校验非负半径并以平方距离精确判定接触与穿透深度。",
+  "domain": "圆心间距、两球半径(-1..5)共 24 组碰撞重叠验证。",
+  "mutant": [
+    "    let overlapping = dist_sq <= rsum * rsum;",
+    "    let overlapping = dist_sq < rsum * rsum;"
+  ]
+}
