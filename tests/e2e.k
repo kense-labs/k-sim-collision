@@ -10,5 +10,8 @@ fn main() {
     let e = sim_collision::test_overlap(bad);
     assert(!e.ok && e.rc == 1);
     assert(sim_collision::collision_diagnostic(e.rc) == "negative_collider_radius");
+    assert(sim_collision::collision_diagnostic(0) == "ok");
+    assert(sim_collision::collision_diagnostic(1) == "negative_collider_radius");
+    assert(sim_collision::collision_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
