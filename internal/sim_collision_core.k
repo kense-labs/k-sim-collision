@@ -1,4 +1,4 @@
-namespace core;
+namespace sim_collision_core;
 
 import std;
 

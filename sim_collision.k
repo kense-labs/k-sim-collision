@@ -1,7 +1,7 @@
 namespace sim_collision;
 
 import std;
-import .internal.core;
+import .internal.sim_collision_core;
 
 struct SpherePair {
     x0: i64 = 0,
@@ -29,7 +29,7 @@ fn test_overlap(req: SpherePair&) -> OverlapResult {
     if req.r0 < 0 || req.r1 < 0 {
         return OverlapResult { ok: false, rc: 1, .. };
     }
-    let dist_sq = core::dist2(req.x0, req.y0, req.x1, req.y1);
+    let dist_sq = sim_collision_core::dist2(req.x0, req.y0, req.x1, req.y1);
     let rsum = req.r0 + req.r1;
     let overlapping = dist_sq <= rsum * rsum;
     return OverlapResult { ok: true, rc: 0, overlapping: overlapping, dist_sq: dist_sq };
