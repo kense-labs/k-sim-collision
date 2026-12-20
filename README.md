@@ -1,6 +1,6 @@
 # k-sim-collision
 
-K1502 · 碰撞查询 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1502 · 碰撞查询 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 球体-球体碰撞重叠与穿透深度查询器，校验非负半径并以平方距离精确判定接触与穿透深度。
 
@@ -11,7 +11,7 @@ K1502 · 碰撞查询 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import sim_collision;`：
 
 ```sh
-k add kense-labs/k-sim-collision --version "^0.1.0"
+k add kense-labs/k-sim-collision --version "^0.1.1"
 k lock
 k audit
 ```
