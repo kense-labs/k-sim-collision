@@ -19,13 +19,13 @@ struct OverlapResult {
     dist_sq:     i64  = 0,
 }
 
-fn collision_diagnostic(rc: i64) -> const u8[:] {
+inline fn collision_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "negative_collider_radius"; }
     return "unknown_error";
 }
 
-fn test_overlap(req: SpherePair&) -> OverlapResult {
+inline fn test_overlap(req: SpherePair&) -> OverlapResult {
     if req.r0 < 0 || req.r1 < 0 {
         return OverlapResult { ok: false, rc: 1, .. };
     }
